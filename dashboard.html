@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Wallet | Tableau de bord</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <nav class="navbar">
+    
+   <a href="../index.html" class="logo"></a>
+      <img src="../src/e-Wallet6.gif" alt="Logo E-Wallet">
+    </a>
+    <ul class="nav-links">
+    </ul>
+  </nav>
+</header>
+
+
+<!-- Main Dashboard -->
+<main class="dashboard-main">
+<div class="dashboard-container">
+
+<!-- Sidebar -->
+<aside class="dashboard-sidebar">
+<nav class="sidebar-nav">
+<ul>
+
+<li class="active">
+<a href="#overview">
+<i class="fas fa-home"></i>
+<span>Vue d'ensemble</span>
+</a>
+</li>
+
+<li>
+<a href="#transactions">
+<i class="fas fa-exchange-alt"></i>
+<span>Transactions</span>
+</a>
+</li>
+
+<li>
+<a href="#cards">
+<i class="fas fa-credit-card"></i>
+<span>Mes cartes</span>
+</a>
+</li>
+
+<li>
+<a href="#transfers">
+<i class="fas fa-paper-plane"></i>
+<span>Transferts</span>
+</a>
+</li>
+
+<li class="separator"></li>
+
+<li>
+<a href="#support">
+<i class="fas fa-headset"></i>
+<span>Aide & Support</span>
+</a>
+</li>
+
+</ul>
+</nav>
+</aside>
+
+<!-- Dashboard Content -->
+<div class="dashboard-content">
+
+<section id="overview" class="dashboard-section active">
+
+<div class="section-header">
+<h2>Bonjour, <span id="greetingName">?</span> !</h2>
+<p class="date-display" id="currentDate"></p>
+</div>
+
+<div class="summary-cards">
+
+<div class="summary-card">
+<div class="card-icon blue">
+<i class="fas fa-wallet"></i>
+</div>
+<div class="card-details">
+<span class="card-label">Solde disponible</span>
+<span class="card-value" id="availableBalance">?</span>
+</div>
+</div>
+
+<div class="summary-card">
+<div class="card-icon green">
+<i class="fas fa-arrow-up"></i>
+</div>
+<div class="card-details">
+<span class="card-label">Revenus</span>
+<span class="card-value" id="monthlyIncome">?</span>
+</div>
+</div>
+
+<div class="summary-card">
+<div class="card-icon red">
+<i class="fas fa-arrow-down"></i>
+</div>
+<div class="card-details">
+<span class="card-label">Dépenses</span>
+<span class="card-value" id="monthlyExpenses">?</span>
+</div>
+</div>
+
+<div class="summary-card">
+<div class="card-icon purple">
+<i class="fas fa-credit-card"></i>
+</div>
+<div class="card-details">
+<span class="card-label">Cartes actives</span>
+<span class="card-value" id="activeCards">?</span>
+</div>
+</div>
+
+</div>
+
+</section>
+<section id="transfers" class="dashboard-section active">
+
+<div class="section-header">
+<h2>Effectuer un transfert</h2>
+</div>
+
+<div class="transfer-form">
+
+<div class="input-group">
+<input type="text" id="beneficiaire" placeholder="Bénéficiaire">
+</div>
+
+<div class="input-group">
+<input type="number" id="amount" placeholder="Montant">
+</div>
+
+<button id="transferBtn" class="btn btn-primary">
+Transférer
+</button>
+
+<p id="transferResult"></p>
+
+</div>
+
+</section>
+</div>
+</div>
+</main>
+
+
+<!-- Footer -->
+<footer>
+<p>&copy; 2026 E-Wallet. Tous droits réservés.</p>
+</footer>
+
+
+<!-- JavaScript -->
+<script type="module" src="../controllers/dashboard.js"></script>
+
+</body>
+</html>
