@@ -4,7 +4,7 @@ loginBtn.addEventListener("click",handlestart);
 function handlestart(){
     loginBtn.textContent="loading";
     setTimeout(()=>{
-        document.location="view/login.html";
+        document.location="login.html";
        
     } , 2000);
 }
